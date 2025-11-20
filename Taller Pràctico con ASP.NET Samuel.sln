@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Taller Pràctico con ASP.NET Samuel", "Taller Pràctico con ASP.NET Samuel.csproj", "{35A04EE1-674C-45AE-B9CE-34FF36A391BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35A04EE1-674C-45AE-B9CE-34FF36A391BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35A04EE1-674C-45AE-B9CE-34FF36A391BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35A04EE1-674C-45AE-B9CE-34FF36A391BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35A04EE1-674C-45AE-B9CE-34FF36A391BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {525A9350-9FBD-47C7-81EF-6C4E5FD0A2C7}
+	EndGlobalSection
+EndGlobal
